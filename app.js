@@ -1,7 +1,7 @@
 // AmmaClub — настройте ссылки и события в этом файле.
 const CONFIG = {
   vkUrl: "https://vk.com/amgaclub",
-  tildaUrl: "https://ВАШ-САЙТ.tilda.ws",
+  tildaUrl: "https://ammaclub.ru",
   // Вставьте официальную ссылку на страницу покупки/мероприятие Quick Tickets.
   quickTicketsUrl: "https://quicktickets.ru/",
   events: [
